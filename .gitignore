@@ -1,0 +1,24 @@
+--- Maven ---
+
+target/
+*.class
+
+--- IntelliJ IDEA (User B's files - IGNORED) ---
+
+.idea/
+*.iml
+*.iws
+out/
+
+--- VS Code (User A's files - IGNORED) ---
+
+.vscode/
+.settings/
+.classpath
+.project
+bin/
+
+--- OS Junk ---
+
+.DS_Store
+Thumbs.db
